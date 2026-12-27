@@ -1,0 +1,44 @@
+# 环境与密钥
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.coverage
+htmlcov/
+dist/
+build/
+*.egg-info/
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# Java
+target/
+*.class
+.gradle/
+
+# 测试产物
+reports/
+allure-results/
+allure-report/
+*.log
+
+# IDE / 编辑器
+.idea/
+.vscode/
+*.swp
+*.iml
+
+# 系统文件
+.DS_Store
+Thumbs.db
